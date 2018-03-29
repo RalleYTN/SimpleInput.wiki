@@ -5,9 +5,9 @@ Should the contents in this wiki be out of date, please contact the developer (r
 
 ## Contents
 
-- [Getting Started](/Getting Started.md)
-- [Listening to Inputs from a Gamepad](/Listening to Inputs from a Gamepad.md)
-- [DirectInput & XInput](/DirectInput & XInput.md)
-- [Controlling the Mouse with a Gamepad](/Controlling the Mouse with a Gamepad.md)
-- [Checking if Devices were removed or added](/Checking if Devices were removed or added.md)
+- [Getting Started](/Getting-Started.md)
+- [Listening to Inputs from a Gamepad](/Listening-to-Inputs-from-a-Gamepad.md)
+- [DirectInput & XInput](/DirectInput-&-XInput.md)
+- [Controlling the Mouse with a Gamepad](/Controlling-the-Mouse-with-a-Gamepad.md)
+- [Checking if Devices were removed or added](/Checking-if-Devices-were-removed-or-added.md)
 - [Links](/Links.md)
