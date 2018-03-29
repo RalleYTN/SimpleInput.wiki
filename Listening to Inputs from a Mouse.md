@@ -9,6 +9,10 @@ The method `DeviceManager.addMouseListener` will add the given `MouseListener` t
 Then we have to call the `startListening` method for the mouse.
 Otherwise the thread that listens to the input events will not start.
 
+
+It is only possible to listen to the left, middle, and right mouse button.
+Extra buttons will be ignored.
+
 ### Example for an implementation of `MouseListener`
 ```java
 public class Adapter implements MouseListener {
@@ -121,6 +125,9 @@ List<Mouse> mice = DeviceManager.getMice();
 Mouse myMouse = mice.get(0); // the first mouse
 myMouse.addMouseListener(new Adapter());
 myMouse.startListening();
+
+// When we listen to a single mouse, we can ask which buttons are currently down.
+boolean isLeftButtonDown = myMouse.isButtonDown(MouseEvent.BUTTON_LEFT);
 
 // YOUR CODE
 
