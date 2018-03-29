@@ -1,1 +1,8 @@
-Welcome to the SimpleInput wiki!
+- Online Documentation: https://ralleytn.github.io/SimpleInput/
+- Download: https://github.com/RalleYTN/SimpleInput/releases
+- Travis CI: https://travis-ci.org/RalleYTN/SimpleInput
+- Coveralls: https://coveralls.io/github/RalleYTN/SimpleInput?branch=master
+- Codacy: https://app.codacy.com/app/ralph.niemitz/SimpleInput/dashboard
+- XInput & DirectInput: https://msdn.microsoft.com/en-us/library/windows/desktop/ee417014(v=vs.85).aspx
+- JInput: https://github.com/jinput/jinput
+- ControllerListener not working: http://www.java-gaming.org/index.php?topic=23964.0
