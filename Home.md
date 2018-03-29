@@ -5,11 +5,11 @@ Should the contents in this wiki be out of date, please contact the developer (r
 
 ## Contents
 
-- [Getting Started](/Getting-Started.md)
-- [Listening to Inputs from a Mouse](/RalleYTN/SimpleInput/wiki/Listening-to-Inputs-from-a-Mouse.md)
-- [Listening to Inputs from a Keyboard](/RalleYTN/SimpleInput/wiki/Listening-to-Inputs-from-a-Keyboard.md)
-- [Listening to Inputs from a Gamepad](/RalleYTN/SimpleInput/wiki/Listening-to-Inputs-from-a-Gamepad.md)
-- [DirectInput & XInput](/RalleYTN/SimpleInput/wiki/DirectInput-&-XInput.md)
-- [Controlling the Mouse with a Gamepad](/RalleYTN/SimpleInput/wiki/Controlling-the-Mouse-with-a-Gamepad.md)
-- [Checking if Devices were removed or added](/RalleYTN/SimpleInput/wiki/Checking-if-Devices-were-removed-or-added.md)
-- [Links](/Links.md)
+- [Getting Started](/RalleYTN/SimpleInput/wiki/Getting-Started)
+- [Listening to Inputs from a Mouse](/RalleYTN/SimpleInput/wiki/Listening-to-Inputs-from-a-Mouse)
+- [Listening to Inputs from a Keyboard](/RalleYTN/SimpleInput/wiki/Listening-to-Inputs-from-a-Keyboard)
+- [Listening to Inputs from a Gamepad](/RalleYTN/SimpleInput/wiki/Listening-to-Inputs-from-a-Gamepad)
+- [DirectInput & XInput](/RalleYTN/SimpleInput/wiki/DirectInput-&-XInput)
+- [Controlling the Mouse with a Gamepad](/RalleYTN/SimpleInput/wiki/Controlling-the-Mouse-with-a-Gamepad)
+- [Checking if Devices were removed or added](/RalleYTN/SimpleInput/wiki/Checking-if-Devices-were-removed-or-added)
+- [Links](/RalleYTN/SimpleInput/wiki/Links)
