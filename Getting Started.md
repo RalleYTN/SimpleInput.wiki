@@ -29,3 +29,9 @@ An interface that extends `DevieListener` to provide the methods that will be fi
 An adapter class that implements the listener class and leaves the method bodies empty, a class
 that extends `DeviceEvent` and methods in the `DeviceManager` to retrieve all devices of that type and to
 add and remove listeners to/from all devices of that type.
+
+## Related
+
+- [Listening to Inputs from a Mouse](/RalleYTN/SimpleInput/wiki/Listening-to-Inputs-from-a-Mouse)
+- [Listening to Inputs from a Keyboard](/RalleYTN/SimpleInput/wiki/Listening-to-Inputs-from-a-Keyboard)
+- [Listening to Inputs from a Gamepad](/RalleYTN/SimpleInput/wiki/Listening-to-Inputs-from-a-Gamepad)
